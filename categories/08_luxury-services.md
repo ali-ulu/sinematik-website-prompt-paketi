@@ -2,21 +2,15 @@
 
 ### Hero
 ```
-Ultra-cinematic atmosphere shot conveying a luxury service experience — spa, hotel, consulting or exclusive event. Soft volumetric light, refined interior or setting, emotional and aspirational mood. High-end hospitality and lifestyle campaign aesthetic.
+Ultra-cinematic atmosphere image representing the luxury service experience. Elegant lighting, refined mood, no product needed — focus on feeling, space and emotion. High-end brand film aesthetic.
 ```
 
-### Cinematic Film
+### Cinematic Film (Atmosphere)
 ```
-10-second continuous cinematic sequence. Mood and environment stay coherent and premium.
-
-0-3s: Opens from soft darkness into the space with elegant light.
-3-6s: Slow camera movement through the atmosphere, materials and details of the experience.
-6-10s: Settles on a calm, centered, luxurious frame.
-
-Soft cinematic color grade, emotional, refined.
+Premium 10-second continuous cinematic sequence conveying the essence of the luxury service. Soft volumetric light, elegant camera movement, refined color grade. Focus on atmosphere, texture, light and emotion rather than a single object. Seamless, immersive, high-end brand film style.
 ```
 
-### Detail
+### Supporting Visuals
 ```
-Close-ups of textures, materials, amenities and craftsmanship that define the luxury service experience.
+Series of refined still images: elegant interiors, soft light details, texture close-ups, human-scale moments (without recognizable faces if not provided). Consistent luxurious cinematic grade.
 ```
