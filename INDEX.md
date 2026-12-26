@@ -2,69 +2,69 @@
 
 **Total categories: 60** | Package version: 1.23
 
-Full single-file package lives in the project as `Sinematik_Website_Prompt_Paketi.md`.
+All category prompt files are under [`categories/`](./categories/).
 
 ## Categories
 
-1. MODA / GİYİM (Fashion & Apparel)
-2. AYAKKABI / SNEAKER
-3. ÇANTA & AKSESUAR
-4. SAAT & MÜCEVHER
-5. GÜZELLİK & KOZMETİK
-6. ELEKTRONİK & GADGET
-7. EV & MOBİLYA
-8. HİZMETLER (Luxury Service – Spa, Hotel, Consulting, Experience)
-9. OTOMOTİV / PREMIUM ARAÇ AKSESUARI
-10. LUXURY FOOD & BEVERAGE
-11. PREMIUM PET PRODUCTS
-12. HEALTH & WELLNESS DEVICES
-13. PREMIUM SPORTS EQUIPMENT
-14. BABY & KIDS PREMIUM PRODUCTS
-15. FINE ART & COLLECTIBLES
-16. LUXURY TRAVEL & LUGGAGE
-17. PREMIUM AUDIO & HI-FI EQUIPMENT
-18. LUXURY FRAGRANCE & PERFUME
-19. LUXURY KITCHEN & CULINARY EQUIPMENT
-20. PREMIUM EYEWEAR & SUNGLASSES
-21. LUXURY WRITING INSTRUMENTS & STATIONERY
-22. PREMIUM DESIGNER LIGHTING
-23. LUXURY OUTDOOR & ADVENTURE GEAR
-24. PREMIUM CYCLING & BICYCLES
-25. LUXURY BEDDING & HOME TEXTILES
-26. PREMIUM PHOTOGRAPHY EQUIPMENT
-27. LUXURY MUSICAL INSTRUMENTS
-28. PREMIUM BARWARE & SPIRITS ACCESSORIES
-29. LUXURY AUTOMOTIVE VEHICLES
-30. PREMIUM WINE & CHAMPAGNE
-31. LUXURY GOLF EQUIPMENT
-32. PREMIUM COFFEE & ESPRESSO EQUIPMENT
-33. LUXURY CIGARS & HUMIDORS
-34. PREMIUM HOME FRAGRANCE & CANDLES
-35. LUXURY PERSONAL GROOMING & SHAVING
-36. LUXURY MARINE & YACHTING EQUIPMENT
-37. PREMIUM WINTER SPORTS EQUIPMENT
-38. LUXURY BATHROOM & SPA FIXTURES
-39. PREMIUM SMART HOME & HOME AUTOMATION
-40. LUXURY OUTDOOR LIVING & PATIO FURNITURE
-41. PREMIUM EXECUTIVE OFFICE & WORKSPACE FURNITURE
-42. LUXURY FINE JEWELRY & PRECIOUS GEMSTONES
-43. PREMIUM MOTORCYCLES & LUXURY BIKES
-44. LUXURY EQUESTRIAN EQUIPMENT
-45. PREMIUM CHESS SETS & LUXURY BOARD GAMES
-46. LUXURY OPTICAL INSTRUMENTS
-47. PREMIUM FISHING EQUIPMENT
-48. LUXURY HOME CINEMA & PROJECTION SYSTEMS
-49. LUXURY POCKET KNIVES & PREMIUM EDC TOOLS
-50. PREMIUM MECHANICAL KEYBOARDS & LUXURY DESK PERIPHERALS
-51. LUXURY CLIMBING & MOUNTAINEERING GEAR
-52. PREMIUM TENNIS EQUIPMENT
-53. LUXURY FINE CHINA & CRYSTAL TABLEWARE
-54. PREMIUM LUXURY HOME APPLIANCES
-55. LUXURY MECHANICAL WATCHES & TIMEPIECES
-56. PREMIUM SKINCARE & LUXURY COSMETICS
-57. LUXURY DESIGNER RUGS & HANDWOVEN CARPETS
-58. PREMIUM ARTISANAL CHOCOLATE & LUXURY CONFECTIONS
-59. LUXURY DESIGNER HATS & PREMIUM HEADWEAR
-60. PREMIUM LUXURY WALLETS & SMALL LEATHER GOODS
+1. [Fashion & Apparel](categories/01_fashion-apparel.md)
+2. [Footwear / Sneaker](categories/02_footwear-sneaker.md)
+3. [Bags & Accessories](categories/03_bags-accessories.md)
+4. [Watches & Jewelry](categories/04_watches-jewelry.md)
+5. [Beauty & Cosmetics](categories/05_beauty-cosmetics.md)
+6. [Electronics & Gadgets](categories/06_electronics-gadgets.md)
+7. [Home & Furniture](categories/07_home-furniture.md)
+8. [Luxury Services](categories/08_luxury-services.md)
+9. [Automotive Accessories](categories/09_automotive-accessories.md)
+10. [Luxury Food & Beverage](categories/10_luxury-food-beverage.md)
+11. [Premium Pet Products](categories/11_premium-pet-products.md)
+12. [Health & Wellness Devices](categories/12_health-wellness-devices.md)
+13. [Premium Sports Equipment](categories/13_premium-sports-equipment.md)
+14. [Baby & Kids Premium](categories/14_baby-kids-premium.md)
+15. [Fine Art & Collectibles](categories/15_fine-art-collectibles.md)
+16. [Luxury Travel & Luggage](categories/16_luxury-travel-luggage.md)
+17. [Premium Audio & Hi-Fi](categories/17_premium-audio-hifi.md)
+18. [Luxury Fragrance & Perfume](categories/18_luxury-fragrance-perfume.md)
+19. [Luxury Kitchen & Culinary](categories/19_luxury-kitchen-culinary.md)
+20. [Premium Eyewear & Sunglasses](categories/20_premium-eyewear-sunglasses.md)
+21. [Writing Instruments & Stationery](categories/21_writing-instruments-stationery.md)
+22. [Designer Lighting](categories/22_designer-lighting.md)
+23. [Outdoor & Adventure Gear](categories/23_outdoor-adventure-gear.md)
+24. [Premium Cycling & Bicycles](categories/24_premium-cycling-bicycles.md)
+25. [Luxury Bedding & Textiles](categories/25_luxury-bedding-textiles.md)
+26. [Premium Photography Equipment](categories/26_premium-photography-equipment.md)
+27. [Luxury Musical Instruments](categories/27_luxury-musical-instruments.md)
+28. [Premium Barware & Spirits](categories/28_premium-barware-spirits.md)
+29. [Luxury Automotive Vehicles](categories/29_luxury-automotive-vehicles.md)
+30. [Premium Wine & Champagne](categories/30_premium-wine-champagne.md)
+31. [Luxury Golf Equipment](categories/31_luxury-golf-equipment.md)
+32. [Premium Coffee & Espresso](categories/32_premium-coffee-espresso.md)
+33. [Luxury Cigars & Humidors](categories/33_luxury-cigars-humidors.md)
+34. [Premium Home Fragrance & Candles](categories/34_premium-home-fragrance-candles.md)
+35. [Luxury Personal Grooming](categories/35_luxury-personal-grooming.md)
+36. [Luxury Marine & Yachting](categories/36_luxury-marine-yachting.md)
+37. [Premium Winter Sports](categories/37_premium-winter-sports.md)
+38. [Luxury Bathroom & Spa](categories/38_luxury-bathroom-spa.md)
+39. [Premium Smart Home](categories/39_premium-smart-home.md)
+40. [Luxury Outdoor Living](categories/40_luxury-outdoor-living.md)
+41. [Premium Executive Office](categories/41_premium-executive-office.md)
+42. [Luxury Fine Jewelry](categories/42_luxury-fine-jewelry.md)
+43. [Premium Motorcycles](categories/43_premium-motorcycles.md)
+44. [Luxury Equestrian](categories/44_luxury-equestrian.md)
+45. [Premium Chess & Board Games](categories/45_premium-chess-board-games.md)
+46. [Luxury Optical Instruments](categories/46_luxury-optical-instruments.md)
+47. [Premium Fishing Equipment](categories/47_premium-fishing-equipment.md)
+48. [Luxury Home Cinema](categories/48_luxury-home-cinema.md)
+49. [Luxury Pocket Knives & EDC](categories/49_luxury-pocket-knives-edc.md)
+50. [Premium Mechanical Keyboards](categories/50_premium-mechanical-keyboards.md)
+51. [Luxury Climbing & Mountaineering](categories/51_luxury-climbing-mountaineering.md)
+52. [Premium Tennis Equipment](categories/52_premium-tennis-equipment.md)
+53. [Luxury Fine China & Crystal](categories/53_luxury-fine-china-crystal.md)
+54. [Premium Home Appliances](categories/54_premium-home-appliances.md)
+55. [Luxury Mechanical Watches](categories/55_luxury-mechanical-watches.md)
+56. [Premium Skincare & Cosmetics](categories/56_premium-skincare-cosmetics.md)
+57. [Luxury Designer Rugs](categories/57_luxury-designer-rugs.md)
+58. [Premium Artisanal Chocolate](categories/58_premium-artisanal-chocolate.md)
+59. [Luxury Designer Hats & Headwear](categories/59_luxury-designer-hats-premium-headwear.md)
+60. [Premium Luxury Wallets & Leather Goods](categories/60_premium-luxury-wallets-small-leather-goods.md)
 
-Each category includes Hero, Cinematic Film (10s), Multi-Angle Product Sheet, and Detail Close-ups prompts with pixel-level reference fidelity.
+Each category includes **Hero**, **Cinematic Film (10s)**, **Multi-Angle Product Sheet**, and **Detail Close-ups** with pixel-level reference fidelity.
