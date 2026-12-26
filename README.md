@@ -18,35 +18,22 @@ Premium, consistent, cinematic prompt sets for product and service websites acro
 
 All prompts emphasize **pixel-level fidelity** to the reference product, luxury cinematic lighting, and photorealistic materials.
 
-## Files in this repo
+## Repo structure
 
 | Path | Description |
 |------|-------------|
-| [INDEX.md](./INDEX.md) | Full list of all 60 categories |
-| [Sinematik_Website_Prompt_Paketi.md](./Sinematik_Website_Prompt_Paketi.md) | Overview + category index |
-| [categories/](./categories/) | Sample full prompt sets |
+| [INDEX.md](./INDEX.md) | Full list of all 60 categories with links |
+| [categories/](./categories/) | **60** full prompt files (`01`–`60`) |
 | [scripts/validate_prompts.py](./scripts/validate_prompts.py) | Structure validator |
-| [.github/workflows/](./.github/workflows/) | CI / scheduled automation |
-
-The complete single-file package (all 60 categories, ~131 KB) is the source of truth in the Prompt Projesi workspace (`Sinematik_Website_Prompt_Paketi.md`). Additional category files can be pushed here on request.
-
-## Sample categories (full prompts)
-
-- [categories/01_fashion-apparel.md](./categories/01_fashion-apparel.md)
-- [categories/59_luxury-designer-hats-premium-headwear.md](./categories/59_luxury-designer-hats-premium-headwear.md)
-- [categories/60_premium-luxury-wallets-small-leather-goods.md](./categories/60_premium-luxury-wallets-small-leather-goods.md)
+| [.github/workflows/](./.github/workflows/) | CI + weekly expansion reminder |
 
 ## GitHub Actions
 
-| Workflow | Tetikleyici | Ne yapar |
-|----------|-------------|----------|
-| **Validate Prompts** | `push` / `PR` (`categories/**`) + manuel | Hero, Cinematic Film, Multi-Angle, Detail bölümleri, fence ve pixel-fidelity kontrolü |
-| **Weekly Category Expansion Reminder** | Her **Pazartesi 07:00 UTC** (≈ 10:00 Istanbul) + manuel | `weekly-expansion` etiketli issue açar |
-| **Release Check** | Manuel (`version` input) | Sürüm öncesi validate çalıştırır |
-
-Manuel çalıştırma: **Actions** sekmesi → workflow seç → **Run workflow**.
-
-Yerel validate:
+| Workflow | Trigger | What it does |
+|----------|---------|--------------|
+| **Validate Prompts** | `push` / `PR` + manual | Section structure, fences, pixel-fidelity checks |
+| **Weekly Category Expansion Reminder** | Monday 07:00 UTC (≈ 10:00 Istanbul) + manual | Opens `weekly-expansion` issue |
+| **Release Check** | Manual (`version` input) | Pre-release validate |
 
 ```bash
 python scripts/validate_prompts.py
