@@ -2,13 +2,12 @@
 
 **Version:** 1.23  
 **Date:** 2026-12-26  
-**Project:** Cinematic Product & Service Websites
+**Project:** Cinematic Product & Service Websites  
+**Owner:** [ali-ulu](https://github.com/ali-ulu)
 
-Premium, consistent, cinematic prompt sets for product and service websites across luxury categories.
+Premium, consistent, cinematic prompt sets for product and service websites across **60 luxury categories**.
 
-## What's inside
-
-Each category includes:
+## What's inside each category
 
 1. **Hero** – First impact, emotional connection  
 2. **Cinematic Film (10s)** – Continuous ultra-photorealistic commercial take  
@@ -17,13 +16,21 @@ Each category includes:
 
 All prompts emphasize **pixel-level fidelity** to the reference product, luxury cinematic lighting, and photorealistic materials.
 
-## Categories (60)
+## Files in this repo
 
-Fashion & Apparel · Footwear · Bags & Accessories · Watches & Jewelry · Beauty · Electronics · Home & Furniture · Luxury Services · Automotive Accessories · Luxury Food & Beverage · Premium Pet Products · Health & Wellness Devices · Premium Sports Equipment · Baby & Kids · Fine Art & Collectibles · Luxury Travel & Luggage · Premium Audio & Hi-Fi · Luxury Fragrance · Luxury Kitchen & Culinary · Premium Eyewear · Writing Instruments · Designer Lighting · Outdoor & Adventure · Cycling · Bedding & Home Textiles · Photography · Musical Instruments · Barware · Automotive Vehicles · Wine & Champagne · Golf · Coffee & Espresso · Cigars & Humidors · Home Fragrance · Personal Grooming · Marine & Yachting · Winter Sports · Bathroom & Spa · Smart Home · Outdoor Living · Executive Office · Fine Jewelry · Motorcycles · Equestrian · Chess & Board Games · Optical Instruments · Fishing · Home Cinema · Pocket Knives & EDC · Mechanical Keyboards · Climbing · Tennis · Fine China & Crystal · Home Appliances · Mechanical Watches · Skincare & Cosmetics · Designer Rugs · Artisanal Chocolate · **Designer Hats & Headwear** · **Luxury Wallets & Small Leather Goods**
+| Path | Description |
+|------|-------------|
+| [INDEX.md](./INDEX.md) | Full list of all 60 categories |
+| [Sinematik_Website_Prompt_Paketi.md](./Sinematik_Website_Prompt_Paketi.md) | Overview + category index |
+| [categories/](./categories/) | Sample full prompt sets |
 
-## File
+The complete single-file package (all 60 categories, ~131 KB) is the source of truth in the Prompt Projesi workspace (`Sinematik_Website_Prompt_Paketi.md`). Additional category files can be pushed here on request.
 
-- [`Sinematik_Website_Prompt_Paketi.md`](./Sinematik_Website_Prompt_Paketi.md) – Full prompt package
+## Sample categories (full prompts)
+
+- [categories/01_fashion-apparel.md](./categories/01_fashion-apparel.md)
+- [categories/59_luxury-designer-hats-premium-headwear.md](./categories/59_luxury-designer-hats-premium-headwear.md)
+- [categories/60_premium-luxury-wallets-small-leather-goods.md](./categories/60_premium-luxury-wallets-small-leather-goods.md)
 
 ## Usage notes
 
