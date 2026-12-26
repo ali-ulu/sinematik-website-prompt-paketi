@@ -1,0 +1,41 @@
+name: Validate Prompts
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - 'categories/**'
+      - 'Sinematik_Website_Prompt_Paketi.md'
+      - 'scripts/**'
+      - '.github/workflows/validate-prompts.yml'
+  pull_request:
+    branches: [main]
+    paths:
+      - 'categories/**'
+      - 'Sinematik_Website_Prompt_Paketi.md'
+      - 'scripts/**'
+  workflow_dispatch:
+
+jobs:
+  validate:
+    name: Validate prompt structure
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+
+      - name: Run validator
+        run: python scripts/validate_prompts.py
+
+      - name: Summary
+        if: always()
+        run: |
+          echo "### Prompt validation" >> "$GITHUB_STEP_SUMMARY"
+          if [ -f validation-report.md ]; then
+            cat validation-report.md >> "$GITHUB_STEP_SUMMARY"
+          fi
